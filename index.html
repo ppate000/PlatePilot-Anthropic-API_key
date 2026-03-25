@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlatePilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="#">
+        <div class="logo-icon">🍳</div>
+        <span class="logo-name">PlatePilot</span>
+      </a>
+      <span class="header-tagline">Search · Scale · Cook</span>
+    </div>
+  </header>
+
+  <div class="api-banner" id="apiBanner">
+    <div class="api-banner-inner">
+      <span class="api-banner-label">🔑 Anthropic API Key</span>
+      <input type="password" id="apiKeyInput" placeholder="sk-ant-api03-..." autocomplete="off" />
+      <span class="api-banner-hint">Get your key at <a href="https://console.anthropic.com" target="_blank" rel="noopener noreferrer">console.anthropic.com</a> — stored only in this tab</span>
+    </div>
+  </div>
+
+  <section class="hero" id="heroSection">
+    <span class="hero-eyebrow">AI-Powered Recipe Search</span>
+    <h1>Find any recipe,<br><em>scaled perfectly</em></h1>
+    <p class="hero-sub">Search millions of recipes on the web and instantly scale ingredients to the exact number of servings you need.</p>
+
+    <div class="search-card" id="searchCard">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Try chicken tikka masala, tiramisu, pad thai…" />
+      <button class="search-btn" id="searchBtn" type="button">Search</button>
+    </div>
+
+    <div class="suggestions" id="suggestions">
+      <button class="suggest-pill" type="button" data-search="Spaghetti Carbonara">Spaghetti Carbonara</button>
+      <button class="suggest-pill" type="button" data-search="Chocolate Lava Cake">Chocolate Lava Cake</button>
+      <button class="suggest-pill" type="button" data-search="Butter Chicken">Butter Chicken</button>
+      <button class="suggest-pill" type="button" data-search="Banana Bread">Banana Bread</button>
+      <button class="suggest-pill" type="button" data-search="Fish Tacos">Fish Tacos</button>
+    </div>
+  </section>
+
+  <main class="main" id="mainArea">
+    <div id="statusBar"></div>
+    <div id="errorBar"></div>
+    <div id="content"></div>
+  </main>
+
+  <footer>
+    Recipes are fetched live from the web via AI search · Ingredient amounts are automatically scaled to your serving size
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
